@@ -118,6 +118,15 @@ A Streamlit project exploring document question-answering with retrieval-augment
 
 ---
 
+## 🏆 Achievements & Technical Milestones
+
+- ✅ Built a Selenium + Java + TestNG test suite with **five automated test cases**
+- ⚙️ Integrated the Selenium project with **Jenkins CI** and published test reports
+- 📜 Earned the **ServiceNow Certified Application Developer (CAD)** credential
+- 🍃 Completed **MongoDB** certification training and the **Infosys AI Training Program**
+
+---
+
 ## 🏅 Certifications & Learning
 
 - ServiceNow Certified Application Developer (CAD)
@@ -153,12 +162,7 @@ A Streamlit project exploring document question-answering with retrieval-augment
 <a href="https://github.com/druvi1609">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:">
-  <img src="https://img.shields.io/badge/Email-D8B4FE?style=for-the-badge&logo=gmail&logoColor=21152F" />
-</a>
+<!-- Add your personal LinkedIn profile URL and preferred contact email here when ready. -->
 
 <br/><br/>
 
