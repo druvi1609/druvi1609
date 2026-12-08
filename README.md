@@ -1,179 +1,218 @@
-<!-- ╔══════════════════════════════════════════════════════════════════════╗
-     ║                 DRUVI • GITHUB PROFILE README                         ║
-     ╚══════════════════════════════════════════════════════════════════════╝ -->
+<!-- Animated neon purple / cyan / pink profile README for druvi1609 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:171126,45:5B2A86,100:C084FC&text=K%20Druvi&fontColor=F7E9FF&fontSize=58&fontAlignY=38&desc=Computer%20Science%20Engineering%20%7C%20GenAI%20%7C%20Full-Stack&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-banner.svg" width="100%" alt="Animated neon K Druvi banner" />
 
 <br/>
 
-<a href="https://github.com/druvi1609">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=D8B4FE&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code+%E2%9C%A8;Exploring+Generative+AI+and+Full-Stack+Development;Learning+by+building+real-world+projects;Code.+Create.+Iterate.+Repeat." alt="Typing intro" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=850&color=FF79D7&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Druvi+%F0%9F%91%8B;Computer+Science+Engineering+Student;Exploring+Generative+AI+%26+AI+Engineering;Building+Full-Stack+Projects+%E2%9A%A1;Turning+curiosity+into+code+%F0%9F%92%BB" alt="Animated typing introduction" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Focus-Generative%20AI%20%26%20Full--Stack-A855F7?style=for-the-badge&labelColor=21152F" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Learning%20%26%20Collaboration-C084FC?style=for-the-badge&labelColor=21152F" />
+<img src="https://img.shields.io/badge/GEN--AI-FF4FD8?style=for-the-badge&logo=sparkles&logoColor=white" />
+<img src="https://img.shields.io/badge/FULL--STACK-7C5CFF?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/ALWAYS%20LEARNING-00D9FF?style=for-the-badge&logo=bookstack&logoColor=071426" />
+
+<br/><br/>
+
+<a href="https://github.com/druvi1609?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20my%20repos-18122B?style=for-the-badge&logo=github&logoColor=FF79D7" />
+</a>
+<a href="https://github.com/druvi1609?tab=projects">
+  <img src="https://img.shields.io/badge/My%20projects-18122B?style=for-the-badge&logo=rocket&logoColor=00D9FF" />
+</a>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
 
-## 👩🏻‍💻 About Me
+## ✨ A little about me
 
-Hey! I'm **K Druvi**, a Computer Science Engineering student interested in building practical software and AI-powered applications.
+<pre>
+name: K Druvi
+role: Computer Science Engineering student
+interests:
+  - Generative AI & AI Engineering
+  - Full-Stack Development
+  - Backend Systems & APIs
+  - Problem Solving & Product Engineering
+  - Building software for real-world problems
+mindset: "Learn it. Build it. Improve it. Repeat."
+</pre>
 
-- 🎓 Pursuing **B.E. in Computer Science & Engineering**
-- 🤖 Exploring **Generative AI, AI engineering and intelligent applications**
-- 🌐 Building skills in **full-stack development and backend systems**
-- 🧩 Interested in **problem-solving, system design and product engineering**
-- 🌱 Learning by experimenting, building projects and improving one commit at a time
+I'm a CSE student who enjoys exploring how software and AI can solve practical problems. I like learning by building, experimenting with new tools, and turning ideas into working projects.
 
-> *Curious mind. Builder mindset. Always learning.*
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
 
----
+## 🌈 My tech universe
 
-## ⚡ Tech Stack
+<div align="center">
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css" />
-</p>
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" />
 
-### Frameworks & Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,tailwind" />
-</p>
+### 🧩 Frameworks & development
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,fastapi,streamlit&theme=dark" />
 
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" />
-</p>
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" />
 
-### AI, Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=github,git,vscode,docker,jenkins,aws,postman,linux" />
-</p>
+### 🛠️ Tools & platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jenkins,aws,postman&theme=dark" />
 
-<p>
-  <img src="https://img.shields.io/badge/Generative%20AI-8B5CF6?style=flat-square&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-6B46C1?style=flat-square&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-7C3AED?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium-7B2CBF?style=flat-square&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/TestNG-9333EA?style=flat-square" />
-</p>
+<br/>
 
----
+<img src="https://img.shields.io/badge/AI%20%26%20ML-LangChain%20%7C%20Hugging%20Face%20%7C%20scikit--learn-FF4FD8?style=flat-square&labelColor=21152F" />
+<img src="https://img.shields.io/badge/Testing-Selenium%20%7C%20TestNG%20%7C%20Maven-00D9FF?style=flat-square&labelColor=12243A" />
 
-## 🚀 Featured Projects
+</div>
+
+<sub>Tools and technologies I've explored or used in coursework and projects; experience levels vary.</sub>
+
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
+
+## 🚀 Things I've been building
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌿 NAVIXA
-**Project repository**
+<h3>🛡️ ContextAd</h3>
 
-An existing project in my GitHub portfolio.
+**Privacy-First AI Advertising Agent**
 
-[View repository](https://github.com/druvi1609/NAVIXA)
+Explores contextual advertising that understands webpage content rather than tracking personal browsing behaviour.
+
+**Stack:** Python · FastAPI · LangChain · LLMs
+
+<a href="https://github.com/druvi1609/ContextAd">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-FF4FD8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 ContextAd
-**Privacy-First AI Advertising Agent**
+<h3>🧪 Selenium Test Automation</h3>
 
-An AI-powered contextual advertising concept focused on webpage content rather than personal tracking.
+**Slider & Progress Bar Testing**
 
-**Stack:** Python · FastAPI · LangChain · LLMs
+Automated UI tests for slider boundaries, midpoint values, progress completion and stopping behaviour.
 
-[View repository](https://github.com/druvi1609/ContextAd)
+**Stack:** Java 21 · Selenium · TestNG · Maven · Jenkins
+
+<a href="https://github.com/druvi1609/Selenium-Slider-ProgressBar-Testing">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-00CFEF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧪 Selenium Slider & Progress Bar Testing
-Automated UI testing using Selenium WebDriver, Java, TestNG and Maven, with Jenkins CI integration.
+<h3>📚 DocQuest</h3>
 
-**Highlights:** Slider boundary/midpoint checks and progress-bar behavior tests.
+**PDF Question-Answering with RAG**
 
-[View repository](https://github.com/druvi1609/Selenium-Slider-ProgressBar-Testing)
+A Streamlit application built to explore document question-answering using retrieval-augmented generation.
+
+**Focus:** PDF ingestion · Retrieval · LLM responses
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 DocQuest
-**PDF Q&A / RAG application**
+<h3>🧭 NAVIXA</h3>
 
-A Streamlit project exploring document question-answering with retrieval-augmented generation.
+**Project repository**
+
+One of the projects in my GitHub portfolio. Visit the repository for its current implementation and details.
+
+<a href="https://github.com/druvi1609/NAVIXA">
+  <img src="https://img.shields.io/badge/EXPLORE%20NAVIXA-9B5CFF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </td>
 </tr>
 </table>
 
----
-
-## 🏆 Achievements & Technical Milestones
-
-- ✅ Built a Selenium + Java + TestNG test suite with **five automated test cases**
-- ⚙️ Integrated the Selenium project with **Jenkins CI** and published test reports
-- 📜 Earned the **ServiceNow Certified Application Developer (CAD)** credential
-- 🍃 Completed **MongoDB** certification training and the **Infosys AI Training Program**
-
----
-
-## 🏅 Certifications & Learning
-
-- ServiceNow Certified Application Developer (CAD)
-- MongoDB certification — ICT
-- Infosys AI Training Program & Certification
-- Exploring Generative AI and AI engineering
-
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=druvi1609&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=druvi1609&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=druvi1609&theme=midnight-purple&hide_border=true&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=D8B4FE" alt="GitHub streak" width="70%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=druvi1609&bg_color=0D1117&color=D8B4FE&line=A855F7&point=E9D5FF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<a href="https://github.com/druvi1609?tab=repositories">
+  <img src="https://img.shields.io/badge/MORE%20ON%20GITHUB-FFB84D?style=for-the-badge&logo=github&logoColor=18122B" />
+</a>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
 
-## 🤝 Connect With Me
+## 🏅 Milestones & credentials
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ServiceNow-Certified%20Application%20Developer%20(CAD)-7C5CFF?style=for-the-badge&logo=servicenow&logoColor=white" />
+<br/><br/>
+<img src="https://img.shields.io/badge/MongoDB-Certification%20(ICT)-00A86B?style=for-the-badge&logo=mongodb&logoColor=white" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Infosys-AI%20Training%20%26%20Certification-FF4FD8?style=for-the-badge&logo=infosys&logoColor=white" />
+
+</div>
+
+- ✅ Built a Selenium automation suite containing **five test cases**
+- ⚙️ Integrated the test project with **Jenkins CI** and generated test reports
+- 🌱 Continuously learning through hands-on AI, development and testing projects
+
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
+
+## 📊 GitHub in motion
 
 <div align="center">
 
 <a href="https://github.com/druvi1609">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=druvi1609&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=120B24&title_color=FF79D7&icon_color=00D9FF&text_color=E9DDFF&ring_color=9B5CFF" alt="Druvi's GitHub stats" />
 </a>
-<!-- Add your personal LinkedIn profile URL and preferred contact email here when ready. -->
+<a href="https://github.com/druvi1609">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=druvi1609&layout=compact&hide_border=true&bg_color=120B24&title_color=00D9FF&text_color=E9DDFF" alt="Most used languages" />
+</a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=druvi1609&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://streak-stats.demolab.com?user=druvi1609&hide_border=true&background=120B24&ring=FF79D7&fire=FFB84D&currStreakLabel=00D9FF&sideLabels=E9DDFF&dates=A99BCB&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-### 💜 Thanks for visiting!
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=druvi1609&bg_color=120B24&color=E9DDFF&line=FF4FD8&point=00D9FF&area=true&hide_border=true&custom_title=Contribution%20Wave" width="100%" alt="Contribution activity graph" />
 
-*Keep learning. Keep building. Keep making an impact.*
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:171126,50:5B2A86,100:C084FC" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=druvi1609&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-divider.svg" width="100%" alt="" />
+
+## 💌 Find me around the web
+
+<div align="center">
+
+<a href="https://github.com/druvi1609">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-18122B?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://github.com/druvi1609?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore%20projects-7C5CFF?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=druvi1609&style=for-the-badge&color=FF4FD8&label=PROFILE+VISITS" alt="Profile visit counter" />
+
+<br/><br/>
+
+### 💜 Thanks for stopping by!
+
+**Stay curious. Build boldly. Make the pixels count.**
+
+<img src="https://raw.githubusercontent.com/druvi1609/druvi1609/main/assets/neon-banner.svg" width="100%" alt="Neon profile footer" />
 
 </div>
