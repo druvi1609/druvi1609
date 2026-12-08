@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Druvi — Code, curiosity, creation</title>
+<desc id="desc">A custom midnight-purple developer banner with a glowing violet planet, orbital paths, a star field, and a creative engineering tagline.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#100B1D"/>
+    <stop offset=".52" stop-color="#211238"/>
+    <stop offset="1" stop-color="#090D19"/>
+  </linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F0ABFC"/>
+    <stop offset=".48" stop-color="#A855F7"/>
+    <stop offset="1" stop-color="#6D28D9"/>
+  </linearGradient>
+  <radialGradient id="planet" cx=".34" cy=".28" r=".78">
+    <stop offset="0" stop-color="#F5D0FE"/>
+    <stop offset=".24" stop-color="#C084FC"/>
+    <stop offset=".7" stop-color="#7E22CE"/>
+    <stop offset="1" stop-color="#3B0764"/>
+  </radialGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#A855F7" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#C4B5FD" stroke-opacity=".08" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<ellipse cx="890" cy="188" rx="340" ry="245" fill="url(#glow)"/>
+<path d="M650 285C790 35 1030 20 1170 110" fill="none" stroke="#C084FC" stroke-opacity=".24" stroke-width="1.5" stroke-dasharray="5 10"/>
+<path d="M690 325C840 130 1030 108 1190 190" fill="none" stroke="#E9D5FF" stroke-opacity=".16" stroke-width="1.5"/>
+<g fill="#F5D0FE">
+  <circle cx="715" cy="70" r="2"/><circle cx="800" cy="48" r="1.8"/><circle cx="1050" cy="54" r="2.2"/>
+  <circle cx="1135" cy="282" r="2"/><circle cx="760" cy="287" r="1.6"/><circle cx="990" cy="324" r="1.5"/>
+  <circle cx="675" cy="170" r="1.5"/><circle cx="1160" cy="105" r="1.4"/>
+</g>
+<g transform="translate(930 184)">
+  <ellipse rx="190" ry="58" transform="rotate(-20)" fill="none" stroke="#E9D5FF" stroke-opacity=".65" stroke-width="3"/>
+  <ellipse rx="215" ry="72" transform="rotate(18)" fill="none" stroke="#A855F7" stroke-opacity=".52" stroke-width="2"/>
+  <circle r="88" fill="url(#planet)"/>
+  <path d="M-65 -40C-25 -74 30 -65 65 -28C24 -38 -3 -18 -11 14C-20 48 -3 69 17 83C-53 75 -101 12 -65 -40Z" fill="#F5D0FE" opacity=".14"/>
+  <path d="M-73 31C-40 54 4 62 51 34" fill="none" stroke="#F5D0FE" stroke-opacity=".36" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="-43" r="6" fill="#F5D0FE" opacity=".8"/>
+</g>
+<g transform="translate(760 105)">
+  <rect width="94" height="54" rx="12" fill="#171027" stroke="#C084FC" stroke-opacity=".72"/>
+  <path d="M24 18L13 27L24 36M42 18L53 27L42 36" fill="none" stroke="#E9D5FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 18L57 36" stroke="#C084FC" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(1055 270)">
+  <rect width="90" height="46" rx="11" fill="#171027" stroke="#A855F7" stroke-opacity=".72"/>
+  <circle cx="22" cy="23" r="5" fill="#F0ABFC"/><circle cx="45" cy="23" r="5" fill="#C084FC"/><circle cx="68" cy="23" r="5" fill="#8B5CF6"/>
+</g>
+<g transform="translate(74 60)">
+  <rect width="128" height="28" rx="14" fill="#A855F7" fill-opacity=".18" stroke="#C084FC" stroke-opacity=".5"/>
+  <circle cx="16" cy="14" r="4" fill="#E9D5FF"/>
+  <text x="29" y="19" fill="#E9D5FF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">HELLO, WORLD</text>
+  <text x="0" y="122" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">DRUVI</text>
+  <rect x="2" y="141" width="118" height="5" rx="2.5" fill="url(#beam)"/>
+  <text x="0" y="184" fill="#E9D5FF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600">Curious by nature. Building by passion.</text>
+  <text x="0" y="218" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">CSE  •  GENERATIVE AI  •  FULL-STACK</text>
+  <text x="0" y="273" fill="#A78BFA" font-family="Courier New, monospace" font-size="14">$ code · create · iterate · repeat</text>
+</g>
+<rect x="1" y="1" width="1198" height="358" rx="25" fill="none" stroke="#C084FC" stroke-opacity=".35" stroke-width="2"/>
+</svg>
